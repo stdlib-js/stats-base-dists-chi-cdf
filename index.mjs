@@ -1,0 +1,4 @@
+// Copyright (c) 2026 The Stdlib Authors. License is Apache-2.0: http://www.apache.org/licenses/LICENSE-2.0
+/// <reference types="./index.d.ts" />
+import t from"https://cdn.jsdelivr.net/gh/stdlib-js/utils-define-nonenumerable-read-only-property@esm/index.mjs";import s,{factory as e}from"https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-dists-gamma-cdf@esm/index.mjs";import n from"https://cdn.jsdelivr.net/gh/stdlib-js/math-base-assert-is-nan@esm/index.mjs";import r from"https://cdn.jsdelivr.net/gh/stdlib-js/utils-constant-function@esm/index.mjs";import{factory as i}from"https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-dists-degenerate-cdf@esm/index.mjs";function d(t,e){return n(t)||n(e)||e<0?NaN:0===e?t<0?0:1:t<=0?0:s(t*t,e/2,.5)}function a(t){var s;return n(t)||t<0?r(NaN):0===t?i(0):(s=e(t/2,.5),function(t){if(n(t))return NaN;if(t<0)return 0;return s(t*t)})}t(d,"factory",a);export{d as default,a as factory};
+//# sourceMappingURL=index.mjs.map
