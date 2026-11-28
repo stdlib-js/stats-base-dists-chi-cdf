@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-11-28)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`28266dd`](https://github.com/stdlib-js/stdlib/commit/28266dd385dd67876970c97b282ab2810f87e89b) - return `NaN` for invalid `k` in `stats/base/dists/chi/cdf` factory [(#16894)](https://github.com/stdlib-js/stdlib/pull/16894)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`28266dd`](https://github.com/stdlib-js/stdlib/commit/28266dd385dd67876970c97b282ab2810f87e89b) - **fix:** return `NaN` for invalid `k` in `stats/base/dists/chi/cdf` factory [(#16894)](https://github.com/stdlib-js/stdlib/pull/16894) _(by Anshu Raj Bisoyi)_
 -   [`af2d985`](https://github.com/stdlib-js/stdlib/commit/af2d9859ef52c83148c11e0b8cf1ef886db0447c) - **test:** migrate `stats/base/dists/chi/cdf` to ULP-based assertions [(#15178)](https://github.com/stdlib-js/stdlib/pull/15178) _(by Athan Reines)_
 -   [`7ae11bc`](https://github.com/stdlib-js/stdlib/commit/7ae11bca9e05607a14425d165dfed57584b880b8) - **chore:** clean-up [(#13834)](https://github.com/stdlib-js/stdlib/pull/13834) _(by Philipp Burckhardt)_
 -   [`31b9282`](https://github.com/stdlib-js/stdlib/commit/31b92826dc9908a24cedf35e7e63592ce9d6cd69) - **docs:** propagate equation-label / SVG copy-paste fixes across `stats/base/dists/*` [(#11799)](https://github.com/stdlib-js/stdlib/pull/11799) _(by Philipp Burckhardt)_
@@ -28,8 +39,9 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
+-   Anshu Raj Bisoyi
 -   Athan Reines
 -   Om-A-osc
 -   Philipp Burckhardt
